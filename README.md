@@ -21,3 +21,7 @@ claude
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; margame is a *me* whose decreed content is the trained-disciplined-path received as cosmic-gift.
 - **Co-sibling:** **hodosme** — the Greek-angle on the same realm-region (the path as open journey); together they deepen POLYPHONIA's polyphone-coverage of the path-as-religious-discipline.
 - **Stands with:** **tapasme** (ascetic-discipline as ordinance — one practice within the path), **bhaktime** (devotion as ordinance — what is walked in bhakti-mārga), and **duyuktame** (yoked-discipline — the yoking of the walker to the path).
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
